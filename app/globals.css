@@ -2062,3 +2062,17 @@ body {
     min-width: 0;
   }
 }
+
+/* Autonics panel placed in the contact section */
+.brand-band.brand-band-side {
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin: 38px 0 0;
+  max-width: 440px;
+}
+.contact-list > a.contact-buy small {
+  color: #ff8a4d;
+}
+.contact-list > a.contact-buy strong {
+  color: #ffb28a;
+}
