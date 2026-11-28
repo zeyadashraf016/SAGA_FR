@@ -179,7 +179,7 @@ export default function Home() {
               <span>Point of contact</span>
             </div>
             <div>
-              <strong>08</strong>
+              <strong>09</strong>
               <span>Markets served</span>
             </div>
           </div>
@@ -369,6 +369,20 @@ export default function Home() {
             <strong>01116633999 · 01113702502 · 01551229500</strong>
             <span>Available for quick coordination</span>
           </div>
+          <div>
+            <small>Cairo office</small>
+            <strong>Cairo, Egypt</strong>
+            <span>SAGA home base</span>
+          </div>
+          <a
+            href="https://wa.me/249996708280"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <small>Sudan WhatsApp</small>
+            <strong>0249996708280</strong>
+            <span>Message the Sudan office</span>
+          </a>
           <a
             href="https://maps.app.goo.gl/HNrskhTN7ruu4zo49"
             target="_blank"
