@@ -7,6 +7,11 @@ const CAIRO: [number, number] = [30.0444, 31.2357];
 
 const markets = [
   { id: "egypt", name: "Egypt", location: CAIRO, home: true },
+  {
+    id: "sudan",
+    name: "Sudan",
+    location: [15.6476, 32.4807] as [number, number],
+  },
   { id: "usa", name: "USA", location: [37.0902, -95.7129] as [number, number] },
   {
     id: "spain",
