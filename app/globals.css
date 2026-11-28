@@ -1945,3 +1945,120 @@ body {
     top: 27px;
   }
 }
+
+/* Autonics brand highlight and email calls to action */
+:root {
+  --autonics: #ff6a1a;
+}
+.brand-autonics {
+  color: var(--autonics);
+  font-weight: 900;
+}
+.brand-band {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 40px;
+  padding: 26px 32px;
+  margin-bottom: 16px;
+  background: #fff;
+  color: #09263b;
+  border-left: 6px solid var(--autonics);
+}
+.brand-band-mark small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: #53646c;
+}
+.brand-band-mark strong {
+  display: block;
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-weight: 900;
+  color: var(--autonics);
+  margin: 6px 0;
+}
+.brand-band-mark span {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #53646c;
+  font-weight: 700;
+}
+.brand-band > p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #3d4d55;
+  max-width: 420px;
+}
+.brand-band-actions {
+  display: flex;
+  gap: 12px;
+}
+.brand-cta {
+  display: block;
+  padding: 14px 20px;
+  border: 1px solid #cfd8d6;
+  color: #09263b;
+  min-width: 190px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.brand-cta:hover {
+  transform: translateY(-2px);
+  border-color: var(--autonics);
+}
+.brand-cta small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: #53646c;
+}
+.brand-cta strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  color: #09263b;
+}
+.brand-cta-primary {
+  background: var(--autonics);
+  border-color: var(--autonics);
+  color: #fff;
+}
+.brand-cta-primary small,
+.brand-cta-primary strong {
+  color: #fff;
+}
+.brand-cta-primary:hover {
+  border-color: #09263b;
+}
+.form-note {
+  margin: 18px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #53646c;
+}
+.form-note a {
+  color: #218d8a;
+  font-weight: 700;
+}
+@media (max-width: 900px) {
+  .brand-band {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 24px 22px;
+  }
+  .brand-band-actions {
+    flex-direction: column;
+  }
+  .brand-cta {
+    min-width: 0;
+  }
+}
