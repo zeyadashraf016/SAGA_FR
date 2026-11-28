@@ -10,21 +10,15 @@ const clients = [
 ];
 
 const products = [
-  [
-    "autonics-proximity-sensors",
-    "Autonics / Sensors",
-    "Inductive proximity sensors",
-  ],
-  [
-    "autonics-temperature-controllers",
-    "Autonics / Controllers",
-    "PID temperature controllers",
-  ],
-  [
-    "autonics-rotary-encoders",
-    "Autonics / Motion devices",
-    "Rotary encoders",
-  ],
+  ["autonics-proximity-sensors", "Sensors", "Proximity sensors"],
+  ["autonics-ultrasonic-sensors", "Sensors", "Ultrasonic sensors"],
+  ["autonics-displacement-sensors", "Sensors", "Laser displacement sensors"],
+  ["autonics-rotary-encoders", "Motion & position", "Rotary encoders"],
+  ["autonics-temperature-controllers", "Controllers", "Temperature controllers"],
+  ["autonics-counters", "Controllers", "Counters"],
+  ["autonics-push-buttons", "Control switches", "Push buttons & pilot lights"],
+  ["autonics-signal-lights", "Signalling", "Signal lights & sirens"],
+  ["autonics-safety-switches", "Safety", "Magnetic safety switches"],
 ];
 
 export default function Home() {
@@ -264,10 +258,6 @@ export default function Home() {
             ))}
           </div>
         </div>
-        <p className="clients-note">
-          Logos shown from SAGA&apos;s company presentation for this concept
-          demonstration.
-        </p>
       </section>
 
       <section className="network" id="network">
@@ -348,7 +338,6 @@ export default function Home() {
           <button className="button" type="button">
             Send request
           </button>
-          <small>Wireframe only — form submission is not connected yet.</small>
         </form>
       </section>
       <section className="contact-info" id="contact">
@@ -359,9 +348,9 @@ export default function Home() {
           </h2>
         </div>
         <div className="contact-list">
-          <a href="mailto:sagafreight@gmail.com">
+          <a href="mailto:sales@sagafr.com">
             <small>Email</small>
-            <strong>sagafreight@gmail.com</strong>
+            <strong>sales@sagafr.com</strong>
             <span>Write to SAGA</span>
           </a>
           <div>
@@ -369,11 +358,15 @@ export default function Home() {
             <strong>01116633999 · 01113702502 · 01551229500</strong>
             <span>Available for quick coordination</span>
           </div>
-          <div>
+          <a
+            href="https://maps.app.goo.gl/LaXPBY64ZyNbszkv8?g_st=aw"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <small>Cairo office</small>
             <strong>Cairo, Egypt</strong>
-            <span>SAGA home base</span>
-          </div>
+            <span>Open in Google Maps</span>
+          </a>
           <a
             href="https://wa.me/249996708280"
             target="_blank"
