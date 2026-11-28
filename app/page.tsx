@@ -210,7 +210,7 @@ export default function Home() {
           <div>
             <p className="kicker">04 / AUTONICS AUTOMATION</p>
             <h2>
-              Industrial automation.
+              <span className="brand-autonics">Autonics</span> automation.
               <br />
               <em>Sourced for business.</em>
             </h2>
@@ -221,6 +221,33 @@ export default function Home() {
             volume and delivery destination—there is no online cart or public
             pricing.
           </p>
+        </div>
+        <div className="brand-band">
+          <div className="brand-band-mark">
+            <small>In partnership with</small>
+            <strong>Autonics</strong>
+            <span>Sensors &amp; controllers · Seoul, Korea</span>
+          </div>
+          <p>
+            Autonics sensors, controllers, encoders and control devices,
+            supplied by SAGA to businesses in Egypt and Sudan.
+          </p>
+          <div className="brand-band-actions">
+            <a
+              className="brand-cta brand-cta-primary"
+              href="mailto:sales@sagafr.com?subject=Autonics%20purchase%20request"
+            >
+              <small>Buy direct</small>
+              <strong>sales@sagafr.com</strong>
+            </a>
+            <a
+              className="brand-cta"
+              href="mailto:sales@sagafr.com?subject=Autonics%20product%20inquiry"
+            >
+              <small>Product inquiries</small>
+              <strong>sales@sagafr.com</strong>
+            </a>
+          </div>
         </div>
         <div className="product-grid">
           {products.map(([image, category, name]) => (
@@ -338,6 +365,9 @@ export default function Home() {
           <button className="button" type="button">
             Send request
           </button>
+          <p className="form-note">
+            Prefer email? Contact <a href="mailto:sales@sagafr.com">sales@sagafr.com</a>
+          </p>
         </form>
       </section>
       <section className="contact-info" id="contact">
@@ -349,9 +379,9 @@ export default function Home() {
         </div>
         <div className="contact-list">
           <a href="mailto:sales@sagafr.com">
-            <small>Email</small>
+            <small>Sales &amp; inquiries</small>
             <strong>sales@sagafr.com</strong>
-            <span>Write to SAGA</span>
+            <span>Quotes, product information and direct purchase</span>
           </a>
           <div>
             <small>WhatsApp</small>
