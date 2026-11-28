@@ -10,12 +10,21 @@ const clients = [
 ];
 
 const products = [
-  ["isolation-gowns", "PPE & protective wear", "Disposable isolation gowns"],
-  ["latex-gloves", "Hand protection", "Latex examination gloves"],
-  ["face-masks", "Medical & hygiene", "Disposable face masks"],
-  ["shoe-covers", "PPE & protective wear", "Disposable shoe covers"],
-  ["hair-nets", "Food safety & hygiene", "Disposable hair nets"],
-  ["nitrile-gloves", "Hand protection", "Blue nitrile gloves"],
+  [
+    "autonics-proximity-sensors",
+    "Autonics / Sensors",
+    "Inductive proximity sensors",
+  ],
+  [
+    "autonics-temperature-controllers",
+    "Autonics / Controllers",
+    "PID temperature controllers",
+  ],
+  [
+    "autonics-rotary-encoders",
+    "Autonics / Motion devices",
+    "Rotary encoders",
+  ],
 ];
 
 export default function Home() {
@@ -205,24 +214,25 @@ export default function Home() {
       <section className="products section" id="products">
         <div className="products-head">
           <div>
-            <p className="kicker">04 / SUPPLIES & SOURCING</p>
+            <p className="kicker">04 / AUTONICS AUTOMATION</p>
             <h2>
-              Selected essentials.
+              Industrial automation.
               <br />
               <em>Sourced for business.</em>
             </h2>
           </div>
           <p>
-            A selected view of SAGA&apos;s PPE and hygiene range. We quote to
-            your required specification, volume and delivery destination—there
-            is no online cart or public pricing.
+            A selected view of the Autonics sensors, controllers and motion
+            devices SAGA supplies. We quote to your required specification,
+            volume and delivery destination—there is no online cart or public
+            pricing.
           </p>
         </div>
         <div className="product-grid">
           {products.map(([image, category, name]) => (
             <article className="product-card" key={image}>
-              <div className="product-image">
-                <img src={`/products/${image}.png`} alt={name} />
+              <div className="product-image product-image-light">
+                <img src={`/products/${image}.jpg`} alt={name} />
               </div>
               <div className="product-copy">
                 <small>{category}</small>
@@ -359,6 +369,17 @@ export default function Home() {
             <strong>01116633999 · 01113702502 · 01551229500</strong>
             <span>Available for quick coordination</span>
           </div>
+          <a
+            href="https://maps.app.goo.gl/HNrskhTN7ruu4zo49"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <small>Sudan office</small>
+            <strong>
+              Umm Badda Al-Hara 6, Omdurman, Ombada, Sudan · MC2W+3M2
+            </strong>
+            <span>Open in Google Maps</span>
+          </a>
           <div>
             <small>Call us</small>
             <strong>01113702502 · 01116633999 · 01551229500</strong>

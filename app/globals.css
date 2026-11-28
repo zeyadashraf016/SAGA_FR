@@ -1464,6 +1464,12 @@ body {
   background: radial-gradient(ellipse at 50% 46%, #0d3749, #08283c 62%, #061b2b);
   overflow: hidden;
 }
+.product-image.product-image-light {
+  background: #fff;
+}
+.product-image.product-image-light img {
+  padding: 0;
+}
 .product-image img {
   display: block;
   width: 100%;
