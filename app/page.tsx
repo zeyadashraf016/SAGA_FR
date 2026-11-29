@@ -339,7 +339,9 @@ export default function Home() {
             Send request
           </button>
           <p className="form-note">
-            Prefer email? Contact <a href="mailto:sales@sagafr.com">sales@sagafr.com</a>
+            Prefer email? Inquiries:{" "}
+            <a href="mailto:info@sagafr.com">info@sagafr.com</a> · Direct
+            purchase: <a href="mailto:sales@sagafr.com">sales@sagafr.com</a>
           </p>
         </form>
       </section>
@@ -362,13 +364,18 @@ export default function Home() {
           </div>
         </div>
         <div className="contact-list">
+          <a href="mailto:info@sagafr.com?subject=Inquiry">
+            <small>Inquiries</small>
+            <strong>info@sagafr.com</strong>
+            <span>General questions, quotes and product information</span>
+          </a>
           <a
             className="contact-buy"
-            href="mailto:sales@sagafr.com?subject=Sales%20and%20product%20inquiry"
+            href="mailto:sales@sagafr.com?subject=Purchase%20request"
           >
-            <small>Sales &amp; inquiries</small>
+            <small>Direct purchase</small>
             <strong>sales@sagafr.com</strong>
-            <span>Quotes, product information and direct purchase</span>
+            <span>Place an order directly with the sales team</span>
           </a>
           <div>
             <small>WhatsApp</small>
