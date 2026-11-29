@@ -1946,12 +1946,9 @@ body {
   }
 }
 
-/* Autonics brand highlight and email calls to action */
-:root {
-  --autonics: #ff6a1a;
-}
+/* Autonics brand highlight — uses the SAGA navy / turquoise palette */
 .brand-autonics {
-  color: var(--autonics);
+  color: var(--teal);
   font-weight: 900;
 }
 .brand-band {
@@ -1961,9 +1958,10 @@ body {
   gap: 40px;
   padding: 26px 32px;
   margin-bottom: 16px;
-  background: #fff;
-  color: #09263b;
-  border-left: 6px solid var(--autonics);
+  background: linear-gradient(135deg, #0a2f46, #08263b);
+  color: #f4ffff;
+  border: 1px solid #ffffff1f;
+  border-left: 4px solid var(--teal);
 }
 .brand-band-mark small {
   display: block;
@@ -1971,7 +1969,7 @@ body {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   font-weight: 800;
-  color: #53646c;
+  color: var(--mint);
 }
 .brand-band-mark strong {
   display: block;
@@ -1979,21 +1977,21 @@ body {
   line-height: 1;
   letter-spacing: -0.04em;
   font-weight: 900;
-  color: var(--autonics);
-  margin: 6px 0;
+  color: #f4ffff;
+  margin: 8px 0;
 }
 .brand-band-mark span {
   font-size: 10px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #53646c;
+  color: #92afb4;
   font-weight: 700;
 }
 .brand-band > p {
   margin: 0;
   font-size: 14px;
   line-height: 1.7;
-  color: #3d4d55;
+  color: #b9ccd2;
   max-width: 420px;
 }
 .brand-band-actions {
@@ -2003,14 +2001,14 @@ body {
 .brand-cta {
   display: block;
   padding: 14px 20px;
-  border: 1px solid #cfd8d6;
-  color: #09263b;
+  border: 1px solid #ffffff33;
+  color: #f4ffff;
   min-width: 190px;
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 .brand-cta:hover {
   transform: translateY(-2px);
-  border-color: var(--autonics);
+  border-color: var(--teal);
 }
 .brand-cta small {
   display: block;
@@ -2018,26 +2016,25 @@ body {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 800;
-  color: #53646c;
+  color: var(--mint);
 }
 .brand-cta strong {
   display: block;
   margin-top: 5px;
   font-size: 15px;
   letter-spacing: -0.01em;
-  color: #09263b;
+  color: #f4ffff;
 }
 .brand-cta-primary {
-  background: var(--autonics);
-  border-color: var(--autonics);
-  color: #fff;
+  background: var(--teal);
+  border-color: var(--teal);
 }
 .brand-cta-primary small,
 .brand-cta-primary strong {
-  color: #fff;
+  color: #052230;
 }
 .brand-cta-primary:hover {
-  border-color: #09263b;
+  border-color: var(--mint);
 }
 .form-note {
   margin: 18px 0 0;
@@ -2070,9 +2067,6 @@ body {
   margin: 38px 0 0;
   max-width: 440px;
 }
-.contact-list > a.contact-buy small {
-  color: #ff8a4d;
-}
 .contact-list > a.contact-buy strong {
-  color: #ffb28a;
+  color: var(--mint);
 }
